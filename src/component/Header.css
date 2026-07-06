@@ -1,0 +1,23 @@
+.header{
+    height: 100Px;
+    Padding: 20px,30px;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(91, 95, 95);
+}
+h2{
+    font-size:60px;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    gap:25px;
+}
+.nav-links a li{
+    list-style-type: none;
+    text-decoration: none;
+    color:rgb(6, 10, 3);
+    font-size:20px;
+}
