@@ -1,0 +1,27 @@
+skill {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f4f4f4;
+}
+
+.skill h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.skill ul {
+  list-style-type:disc;
+  text-align:left;
+  display:inline-block;
+  padding-left:20px;
+}
+
+.skills li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.skills li:hover {
+  background-color: #0056b3;
+}
